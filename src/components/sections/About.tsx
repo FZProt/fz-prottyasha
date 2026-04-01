@@ -14,8 +14,8 @@ export default function About() {
       <div className="grid md:grid-cols-[1fr_2fr] gap-12 items-start">
         {/* Photo placeholder */}
         <div className="flex flex-col items-center gap-4">
-          <div className="w-48 h-48 rounded-2xl border-2 border-[#6366f1]/40 bg-[#1a1d27] flex items-center justify-center overflow-hidden">
-            <Image src="/profile.jpeg" alt="Fatema Zohra Prottyasha" width={192} height={192} className="object-cover" />
+          <div className="w-48 h-48 rounded-2xl border-2 border-[#6366f1]/40 overflow-hidden relative">
+            <Image src="/profile.jpeg" alt="Fatema Zohra Prottyasha" fill className="object-cover" />
           </div>
           <div className="flex items-center gap-1.5 text-sm text-[#64748b]">
             <MapPin size={14} />
