@@ -1,0 +1,17 @@
+import Hero from "@/components/sections/Hero"
+import About from "@/components/sections/About"
+import Publications from "@/components/sections/Publications"
+import Projects from "@/components/sections/Projects"
+import Experience from "@/components/sections/Experience"
+
+export default function Home() {
+  return (
+    <>
+      <Hero />
+      <About />
+      <Publications />
+      <Projects />
+      <Experience />
+    </>
+  )
+}
